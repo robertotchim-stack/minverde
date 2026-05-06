@@ -1,0 +1,208 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--gd:#0d2e0f;--gm:#1a5c1e;--gl:#2e9e35;--gbright:#4ecb57;
+--gpale:#e8f5e9;--gfade:#f1faf2;--earth:#5c3d1e;--sand:#f5f0e8;
+--white:#ffffff;--text:#0d2e0f;--muted:#4a6b4d
+}
+
+body{
+font-family:'Plus Jakarta Sans',sans-serif;
+background:#fff;
+color:var(--text);
+overflow-x:hidden
+}
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+/* NAV */
+nav{
+background:var(--gd);
+height:66px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 2rem;
+position:sticky;
+top:0;
+z-index:200;
+}
+
+.nav-links{
+display:flex;
+gap:1.5rem;
+}
+
+.nav-links a{
+color:rgba(232,245,233,.7);
+text-decoration:none;
+font-size:.85rem;
+}
+
+/* HERO */
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+}
+
+.hero-left{
+padding:3rem;
+background:var(--gd);
+color:#fff;
+}
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.hero-right img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* STATS */
+.stats-bar{
+display:flex;
+justify-content:space-around;
+padding:1.5rem;
+background:var(--gl);
+color:#fff;
+}
+
+/* ABOUT */
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+}
+
+.about-content{
+padding:3rem;
+}
+
+/* ACTIVITIES */
+.activities{
+padding:3rem;
+}
+
+.act-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:1rem;
+}
+
+/* SDG */
+.sdg{
+display:grid;
+grid-template-columns:1fr 1fr;
+padding:3rem;
+background:var(--gd);
+color:#fff;
+}
+
+/* NEWSLETTER */
+.newsletter{
+padding:3rem;
+text-align:center;
+}
+
+.nl-row{
+display:flex;
+gap:10px;
+max-width:400px;
+margin:auto;
+}
+
+.nl-row input{
+flex:1;
+padding:10px;
+}
+
+.nl-row button{
+padding:10px 20px;
+background:var(--gd);
+color:#fff;
+border:none;
+}
+
+/* FOOTER */
+footer{
+display:flex;
+justify-content:space-between;
+padding:2rem;
+background:var(--gd);
+color:#fff;
+}
+
+/* ===================== */
+/* RESPONSIVIDADE */
+/* ===================== */
+
+/* TABLET */
+@media (max-width:1024px){
+.hero{
+grid-template-columns:1fr;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+.sdg{
+grid-template-columns:1fr;
+}
+}
+
+/* MOBILE */
+@media (max-width:768px){
+
+nav{
+padding:0 1rem;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero-left{
+padding:2rem 1.5rem;
+}
+
+.hero h1{
+font-size:1.8rem;
+}
+
+.stats-bar{
+flex-direction:column;
+gap:1rem;
+text-align:center;
+}
+
+.about-content{
+padding:2rem 1.5rem;
+}
+
+.activities{
+padding:2rem 1.5rem;
+}
+
+.newsletter{
+padding:2rem 1.5rem;
+}
+
+.nl-row{
+flex-direction:column;
+}
+
+footer{
+flex-direction:column;
+gap:1rem;
+text-align:center;
+}
+}
+
+
